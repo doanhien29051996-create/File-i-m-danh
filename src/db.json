@@ -1,0 +1,205 @@
+{
+  "students": [
+    {
+      "id": "std_1",
+      "name": "Nguyễn Văn An",
+      "rollNo": "HS001",
+      "gender": "male",
+      "parentName": "Nguyễn Văn Hùng",
+      "parentEmail": "hung.nv@gmail.com",
+      "parentPhone": "0912345678",
+      "note": "Lớp trưởng gương mẫu",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_2",
+      "name": "Trần Thị Bình",
+      "rollNo": "HS002",
+      "gender": "female",
+      "parentName": "Trần Văn Nam",
+      "parentEmail": "nam.tv@gmail.com",
+      "parentPhone": "0987654321",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_3",
+      "name": "Lê Hoàng Nam",
+      "rollNo": "HS003",
+      "gender": "male",
+      "parentName": "Lê Hoàng Sơn",
+      "parentEmail": "son.lh@gmail.com",
+      "parentPhone": "0903334445",
+      "note": "Cần theo dõi sát sao, hay vắng học",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_4",
+      "name": "Phạm Minh Thư",
+      "rollNo": "HS004",
+      "gender": "female",
+      "parentName": "Phạm Văn Thành",
+      "parentEmail": "thanh.pv@gmail.com",
+      "parentPhone": "0934567890",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_5",
+      "name": "Vũ Quốc Anh",
+      "rollNo": "HS005",
+      "gender": "male",
+      "parentName": "Vũ Mạnh Hải",
+      "parentEmail": "hai.vm@gmail.com",
+      "parentPhone": "0955667788",
+      "note": "Thành viên ban cán sự lớp",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_6",
+      "name": "Đặng Hồng Ngọc",
+      "rollNo": "HS006",
+      "gender": "female",
+      "parentName": "Đặng Quốc Khánh",
+      "parentEmail": "khanh.dq@gmail.com",
+      "parentPhone": "0977889900",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_7",
+      "name": "Bùi Tiến Dũng",
+      "rollNo": "HS007",
+      "gender": "male",
+      "parentName": "Bùi Văn Quang",
+      "parentEmail": "quang.bv@gmail.com",
+      "parentPhone": "0911223344",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_8",
+      "name": "Ngô Quốc Khánh",
+      "rollNo": "HS008",
+      "gender": "male",
+      "parentName": "Ngô Tiến Đạt",
+      "parentEmail": "dat.nt@gmail.com",
+      "parentPhone": "0944556677",
+      "note": "Sức khỏe hơi yếu",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_9",
+      "name": "Đỗ Thùy Linh",
+      "rollNo": "HS009",
+      "gender": "female",
+      "parentName": "Đỗ Hoàng Long",
+      "parentEmail": "long.dh@gmail.com",
+      "parentPhone": "0966778899",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_10",
+      "name": "Hoàng Đức Hải",
+      "rollNo": "HS010",
+      "gender": "male",
+      "parentName": "Hoàng Minh Trí",
+      "parentEmail": "tri.hm@gmail.com",
+      "parentPhone": "0988990011",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_11",
+      "name": "Nguyễn Mai Chi",
+      "rollNo": "HS011",
+      "gender": "female",
+      "parentName": "Nguyễn Tiến Minh",
+      "parentEmail": "minh.nt@gmail.com",
+      "parentPhone": "0900112233",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "std_12",
+      "name": "Trịnh Gia Bảo",
+      "rollNo": "HS012",
+      "gender": "male",
+      "parentName": "Trịnh Quốc Việt",
+      "parentEmail": "viet.tq@gmail.com",
+      "parentPhone": "0933445566",
+      "note": "",
+      "createdAt": "2026-06-01T08:00:00Z"
+    }
+  ],
+  "attendance": [
+    { "id": "2026-06-25_std_1", "date": "2026-06-25", "studentId": "std_1", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_2", "date": "2026-06-25", "studentId": "std_2", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_3", "date": "2026-06-25", "studentId": "std_3", "status": "absent_unexcused", "note": "Không liên lạc được với phụ huynh", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_4", "date": "2026-06-25", "studentId": "std_4", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_5", "date": "2026-06-25", "studentId": "std_5", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_6", "date": "2026-06-25", "studentId": "std_6", "status": "late", "note": "Hỏng xe đạp", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_7", "date": "2026-06-25", "studentId": "std_7", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_8", "date": "2026-06-25", "studentId": "std_8", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_9", "date": "2026-06-25", "studentId": "std_9", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_10", "date": "2026-06-25", "studentId": "std_10", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_11", "date": "2026-06-25", "studentId": "std_11", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+    { "id": "2026-06-25_std_12", "date": "2026-06-25", "studentId": "std_12", "status": "present", "updatedAt": "2026-06-25T08:15:00Z" },
+
+    { "id": "2026-06-26_std_1", "date": "2026-06-26", "studentId": "std_1", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_2", "date": "2026-06-26", "studentId": "std_2", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_3", "date": "2026-06-26", "studentId": "std_3", "status": "absent_unexcused", "note": "Trốn học đi chơi game", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_4", "date": "2026-06-26", "studentId": "std_4", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_5", "date": "2026-06-26", "studentId": "std_5", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_6", "date": "2026-06-26", "studentId": "std_6", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_7", "date": "2026-06-26", "studentId": "std_7", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_8", "date": "2026-06-26", "studentId": "std_8", "status": "absent_excused", "note": "Phụ huynh xin nghỉ ốm sốt", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_9", "date": "2026-06-26", "studentId": "std_9", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_10", "date": "2026-06-26", "studentId": "std_10", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_11", "date": "2026-06-26", "studentId": "std_11", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+    { "id": "2026-06-26_std_12", "date": "2026-06-26", "studentId": "std_12", "status": "present", "updatedAt": "2026-06-26T08:15:00Z" },
+
+    { "id": "2026-06-29_std_1", "date": "2026-06-29", "studentId": "std_1", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_2", "date": "2026-06-29", "studentId": "std_2", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_3", "date": "2026-06-29", "studentId": "std_3", "status": "absent_unexcused", "note": "Không liên lạc được", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_4", "date": "2026-06-29", "studentId": "std_4", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_5", "date": "2026-06-29", "studentId": "std_5", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_6", "date": "2026-06-29", "studentId": "std_6", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_7", "date": "2026-06-29", "studentId": "std_7", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_8", "date": "2026-06-29", "studentId": "std_8", "status": "absent_excused", "note": "Nghỉ điều trị bệnh tại bệnh viện", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_9", "date": "2026-06-29", "studentId": "std_9", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_10", "date": "2026-06-29", "studentId": "std_10", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_11", "date": "2026-06-29", "studentId": "std_11", "status": "late", "note": "Ngủ quên", "updatedAt": "2026-06-29T08:15:00Z" },
+    { "id": "2026-06-29_std_12", "date": "2026-06-29", "studentId": "std_12", "status": "present", "updatedAt": "2026-06-29T08:15:00Z" },
+
+    { "id": "2026-06-30_std_1", "date": "2026-06-30", "studentId": "std_1", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_2", "date": "2026-06-30", "studentId": "std_2", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_3", "date": "2026-06-30", "studentId": "std_3", "status": "absent_unexcused", "note": "Vẫn chưa đi học, gia đình bất lực", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_4", "date": "2026-06-30", "studentId": "std_4", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_5", "date": "2026-06-30", "studentId": "std_5", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_6", "date": "2026-06-30", "studentId": "std_6", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_7", "date": "2026-06-30", "studentId": "std_7", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_8", "date": "2026-06-30", "studentId": "std_8", "status": "absent_excused", "note": "Vắng ngày thứ 3, nghỉ dưỡng sức tại nhà", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_9", "date": "2026-06-30", "studentId": "std_9", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_10", "date": "2026-06-30", "studentId": "std_10", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_11", "date": "2026-06-30", "studentId": "std_11", "status": "present", "updatedAt": "2026-06-30T08:15:00Z" },
+    { "id": "2026-06-30_std_12", "date": "2026-06-30", "studentId": "std_12", "status": "late", "note": "Tắc đường", "updatedAt": "2026-06-30T08:15:00Z" }
+  ],
+  "emailConfig": {
+    "dailyEmails": ["hieutruong@truonghoc.edu.vn", "doanhien29051996@gmail.com"],
+    "weeklyEmails": ["giamhieu@truonghoc.edu.vn", "phongdaotao@truonghoc.edu.vn", "doanhien29051996@gmail.com"],
+    "monthlyEmails": ["giamhieu@truonghoc.edu.vn", "so_gd_dt@tiengiang.edu.vn", "doanhien29051996@gmail.com"]
+  },
+  "reportLogs": [
+    {
+      "id": "log_1",
+      "sentAt": "2026-06-29T17:00:00Z",
+      "reportType": "daily",
+      "recipients": ["hieutruong@truonghoc.edu.vn", "doanhien29051996@gmail.com"],
+      "subject": "Báo cáo chuyên cần ngày 29/06/2026 - Lớp Quản Nhiệm",
+      "content": "<h2>BÁO CÁO CHUYÊN CẦN HÀNG NGÀY</h2><p><strong>Ngày báo cáo:</strong> 29/06/2026</p><p><strong>Tổng số học sinh:</strong> 12</p><ul><li>Có mặt: 10</li><li>Vắng không phép: 1 (Lê Hoàng Nam - HS003)</li><li>Vắng có phép: 1 (Ngô Quốc Khánh - HS008)</li><li>Đi muộn: 1 (Nguyễn Mai Chi - HS011)</li></ul><p><strong>Cảnh báo vắng học liên tiếp:</strong> Học sinh <strong>Lê Hoàng Nam</strong> đã vắng học 3 buổi liên tiếp không phép. Đã gửi thông báo cho phụ huynh.</p>",
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Điểm Danh Học Sinh Thông Minh",
+  "description": "Ứng dụng điểm danh học sinh hàng ngày cho giáo viên quản nhiệm, thống kê tình trạng chuyên cần, tự động lập báo cáo gửi email và tích hợp Trợ lý học đường Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
